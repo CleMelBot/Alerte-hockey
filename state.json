@@ -104,6 +104,11 @@
       "available": true,
       "title": "Rouen vs Marseille",
       "when": "01/12/2026 20h00"
+    },
+    "22": {
+      "available": false,
+      "title": "Rouen vs Briancon",
+      "when": "18/12/2026 20h00"
     }
   },
   "consecutive_failures": 0,
