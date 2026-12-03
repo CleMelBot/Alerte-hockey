@@ -109,6 +109,11 @@
       "available": true,
       "title": "Rouen vs Briancon",
       "when": "18/12/2026 20h00"
+    },
+    "23": {
+      "available": false,
+      "title": "Rouen vs Cergy-Pontoise",
+      "when": "20/12/2026 18h00"
     }
   },
   "consecutive_failures": 0,
