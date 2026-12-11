@@ -114,6 +114,11 @@
       "available": false,
       "title": "Rouen vs Cergy-Pontoise",
       "when": "20/12/2026 18h00"
+    },
+    "24": {
+      "available": false,
+      "title": "Rouen vs Gap",
+      "when": "28/12/2026 20h00"
     }
   },
   "consecutive_failures": 0,
