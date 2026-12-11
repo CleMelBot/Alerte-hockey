@@ -119,6 +119,11 @@
       "available": false,
       "title": "Rouen vs Gap",
       "when": "28/12/2026 20h00"
+    },
+    "25": {
+      "available": false,
+      "title": "Rouen vs Grenoble",
+      "when": "03/01/2027 18h00"
     }
   },
   "consecutive_failures": 0,
