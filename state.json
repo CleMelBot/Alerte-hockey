@@ -121,7 +121,7 @@
       "when": "28/12/2026 20h00"
     },
     "25": {
-      "available": true,
+      "available": false,
       "title": "Rouen vs Grenoble",
       "when": "03/01/2027 18h00"
     }
