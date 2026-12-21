@@ -126,7 +126,7 @@
       "when": "03/01/2027 18h00"
     },
     "26": {
-      "available": false,
+      "available": true,
       "title": "Rouen vs Gap",
       "when": "05/01/2027 20h00"
     }
