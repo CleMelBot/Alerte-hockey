@@ -129,6 +129,11 @@
       "available": true,
       "title": "Rouen vs Gap",
       "when": "05/01/2027 20h00"
+    },
+    "27": {
+      "available": false,
+      "title": "Rouen vs Briancon",
+      "when": "08/01/2027 20h00"
     }
   },
   "consecutive_failures": 0,
