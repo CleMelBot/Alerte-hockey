@@ -131,7 +131,7 @@
       "when": "05/01/2027 20h00"
     },
     "27": {
-      "available": false,
+      "available": true,
       "title": "Rouen vs Briancon",
       "when": "08/01/2027 20h00"
     }
